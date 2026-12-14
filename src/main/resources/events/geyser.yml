@@ -1,0 +1,252 @@
+enabled: true
+name: Гейзер
+chest-title: Гейзер
+radius: 50
+gps: true
+teleport: true
+close-chests: true
+show-in-list: true
+timers:
+  announce: 180
+  countdown: 300
+  active: 120
+  cleanup: 0
+countdown-sound:
+  seconds: 5
+  sound: ''
+spawn-sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+bossbar:
+  enabled: true
+  color: RED
+  overlay: SEGMENTED_20
+  titles:
+    countdown: '%mutethemes_color_2%Гейзер %mutethemes_color_15%- Извержение через: %mutethemes_color_21%{seconds} сек'
+    active: '%mutethemes_color_2%Гейзер %mutethemes_color_15%- До взрыва: %mutethemes_color_21%{seconds} сек'
+    cleanup: '%mutethemes_color_2%Гейзер %mutethemes_color_15%- До исчезновения: %mutethemes_color_21%{seconds} сек'
+hologram:
+  enabled: false
+  offset: 0.5 1.5 0.5
+  spacing: 0.25
+  lines: {}
+broadcast:
+  announce:
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╔═══╦═╦══</gradient>%mutethemes_color_3%╦<gradient:%mutethemes_color_3%:%mutethemes_color_1%>═╦══</gradient>%mutethemes_color_3%╦<gradient:%mutethemes_color_3%:%mutethemes_color_1%>══╦══╦══╗</gradient>
+    - '%mutethemes_color_3% ║'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%           %mutethemes_color_25%<obf>|||</obf>%mutethemes_color_1%   [Гейзер]   %mutethemes_color_25%<obf>|||</obf>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Появится уже через%mutethemes_color_15% 3 минуты'
+    - '%mutethemes_color_3% ║'
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╚═══╩═╩══</gradient>%mutethemes_color_3%╩<gradient:%mutethemes_color_3%:%mutethemes_color_1%>═╩══</gradient>%mutethemes_color_3%╩<gradient:%mutethemes_color_3%:%mutethemes_color_1%>══╩══╩══╝</gradient>
+  spawn:
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╔═══╦═╦══</gradient>%mutethemes_color_3%╦<gradient:%mutethemes_color_3%:%mutethemes_color_1%>═╦══</gradient>%mutethemes_color_3%╦<gradient:%mutethemes_color_3%:%mutethemes_color_1%>══╦══╦══╗</gradient>
+    - '%mutethemes_color_3% ║'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%           %mutethemes_color_25%<obf>|||</obf>%mutethemes_color_1%   [Гейзер]   %mutethemes_color_25%<obf>|||</obf>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Уровень лута: {rarity}'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Появился на координатах%mutethemes_color_15% <hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>%mutethemes_color_15%{coords}</click></hover>'
+    - '%mutethemes_color_3% ║'
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╚═══╩═╩══</gradient>%mutethemes_color_3%╩<gradient:%mutethemes_color_3%:%mutethemes_color_1%>═╩══</gradient>%mutethemes_color_3%╩<gradient:%mutethemes_color_3%:%mutethemes_color_1%>══╩══╩══╝</gradient>
+status:
+  countdown:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент появился, до начала %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  active:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент начался, до окончания %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  cleanup:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент закончился, удаление через %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  announce:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Еще не появился, появится через %mutethemes_color_15%{time}'
+  removing:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: Удаление'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+placement:
+  mode: random
+  world: world
+  radius: 2500
+  min-y: 30
+  max-y: 120
+  fixed:
+    world: world
+    x: 0
+    y: 80
+    z: 0
+  schematic: geyser.schem
+  offset: 0 0 0
+  paste-air: true
+  clear-above: 20
+  chest-blocks:
+    - ENDER_CHEST
+  blocked-surfaces:
+    - WATER
+    - LAVA
+    - SNOW
+    - OAK_LEAVES
+    - SPRUCE_LEAVES
+    - BIRCH_LEAVES
+    - JUNGLE_LEAVES
+    - ACACIA_LEAVES
+    - DARK_OAK_LEAVES
+    - AZURE_BLUET
+    - ALLIUM
+    - BLUE_ORCHID
+    - POPPY
+    - DANDELION
+    - SEAGRASS
+    - DEAD_BUSH
+    - FERN
+    - SHORT_GRASS
+    - RED_MUSHROOM
+    - BROWN_MUSHROOM
+    - LILY_OF_THE_VALLEY
+    - CORNFLOWER
+    - OXEYE_DAISY
+    - PINK_TULIP
+    - WHITE_TULIP
+    - ORANGE_TULIP
+    - RED_TULIP
+    - LARGE_FERN
+    - TALL_GRASS
+    - PEONY
+    - ROSE_BUSH
+    - SUNFLOWER
+    - LILAC
+    - CACTUS
+    - SUGAR_CANE
+    - KELP
+    - LILY_PAD
+  blocked-biomes:
+    - OCEAN
+    - RIVER
+    - WINDSWEPT_HILLS
+    - LUKEWARM_OCEAN
+    - FOREST
+    - SWAMP
+    - BEACH
+  terrain:
+    floor-check:
+      enabled: false
+      radius: 4
+      step: 3
+    air-check:
+      enabled: false
+      radius: 5
+      height: 4
+      step: 2
+region-flags:
+  pvp: allow
+  build: deny
+  block-break: deny
+  block-place: deny
+  tnt: deny
+  lighter: deny
+  creeper-explosion: deny
+  ghast-fireball: deny
+  other-explosion: deny
+  enderman-grief: deny
+  fire-spread: deny
+  snowman-trails: deny
+  ravager-grief: deny
+  lava-fire: deny
+  water-flow: deny
+  lava-flow: deny
+  ice-melt: deny
+  chest-access: deny
+geyser:
+  vent-block: bedrock
+  active-block: magma_block
+  idle-blocks:
+    - red_terracotta
+    - netherrack
+    - andesite
+    - cobblestone
+    - stone
+  search-radius: 20
+  reward:
+    min: 1
+    max: 3
+  capacity:
+    min: 14
+    max: 19
+  ejection:
+    lift-min: 0.28
+    lift-max: 0.3
+    spread: 0.1
+  timings:
+    steam: 3
+    item: 1.9
+    cool: 6.5
+    cooldown: 2
+    first-delay: 3.2
+  pause:
+    min: 3
+    max: 16
+    jitter: 0.8
+  stop-when-empty: true
+  lock-until-done: true
+  item-trail:
+    type: FLAME
+    count: 1
+    spread: 0.1 0.1 0.1
+    speed: 0
+    enabled: true
+    period-ticks: 1
+    max-seconds: 3
+    stop-on-ground: true
+    burning: true
+  particles:
+    steam:
+      type: CAMPFIRE_COSY_SMOKE
+      count: 0
+      spread: 0 0.5 0
+      speed: 1
+      offset: 0 0.5 0
+      scatter: 0.5 1.0 0.5
+    lava:
+      type: LAVA
+      count: 5
+      spread: 0.1 0.3 0.1
+      speed: 0
+    burst:
+      type: SMOKE_LARGE
+      count: 40
+      spread: 0.1 0.1 0.1
+      speed: 0.2
+  sounds:
+    eject: ENTITY_GENERIC_EXTINGUISH_FIRE 1 1
+    spout: ENTITY_ITEM_PICKUP 1 1
+    bubble: BLOCK_LAVA_POP 1 1
+    bubble-chance: 25
+  finale:
+    enabled: true
+    delay: 0.15
+    sounds:
+      - ENTITY_GENERIC_EXPLODE 20 0.6
+      - BLOCK_LAVA_EXTINGUISH 10 0.5
+      - ENTITY_LIGHTNING_BOLT_THUNDER 8 0.7
+      - BLOCK_STONE_BREAK 8 0.8
+    particles:
+      blast:
+        type: EXPLOSION_HUGE
+        count: 5
+        spread: 1.5 1.5 1.5
+        speed: 0
+      smoke:
+        type: SMOKE_LARGE
+        count: 100
+        spread: 0 0 0
+        speed: 0.3
+      lava:
+        type: LAVA
+        count: 80
+        spread: 2 1 2
+        speed: 0
+      flame:
+        type: FLAME
+        count: 60
+        spread: 1.5 1.0 1.5
+        speed: 0.1

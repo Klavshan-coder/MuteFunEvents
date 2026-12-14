@@ -1,0 +1,109 @@
+enabled: true
+name: Аирдроп
+chest-title: <b><gradient:#ff1515:#ff9800>[★] Аи</gradient></b><b><#ffa50e>р</b><b><gradient:#ffb21d:#ffda48>дроп</gradient></b>
+radius: 10
+gps: false
+teleport: false
+close-chests: true
+show-in-list: true
+timers:
+  announce: 0
+  countdown: 51
+  active: 120
+  cleanup: 0
+countdown-sound:
+  seconds: 5
+  sound: ''
+spawn-sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+bossbar:
+  enabled: true
+  color: RED
+  overlay: SEGMENTED_20
+  titles:
+    countdown: '%mutethemes_color_21%Аир-дроп %mutethemes_color_15%- вызвали: %mutethemes_color_21%{seconds} сек'
+    active: '%mutethemes_color_21%Аир-дроп %mutethemes_color_15%- получаем: %mutethemes_color_21%{seconds} сек'
+hologram:
+  enabled: true
+  offset: 0.5 2.0 0.5
+  spacing: 0.25
+  lines:
+    countdown:
+      - '%mutethemes_color_21%[Аирдроп]'
+      - '%mutethemes_color_21%<obf>1</obf> %mutethemes_color_15%Вызван! %mutethemes_color_21%<obf>1</obf>'
+    active:
+      - '%mutethemes_color_21%[Аирдроп]'
+      - '%mutethemes_color_21%<obf>1</obf> %mutethemes_color_15%Открыт! %mutethemes_color_21%<obf>1</obf>'
+broadcast:
+  spawn:
+    - ' <gradient:%mutethemes_color_3%:%mutethemes_color_1%>╔══════════</gradient>%mutethemes_color_1% [Аирдроп] <gradient:%mutethemes_color_1%:%mutethemes_color_3%>══════════</gradient>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25% Призван игроком%mutethemes_color_1% {player}'
+    - '%mutethemes_color_3% ║%mutethemes_color_25% на координатах%mutethemes_color_2% %mutethemes_color_1%<hover:show_text:''%mutethemes_color_1%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_1%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>%mutethemes_color_25%'
+    - '%mutethemes_color_3% ╚<b>%mutethemes_color_3%═%mutethemes_color_3%═</b><gradient:%mutethemes_color_3%:%mutethemes_color_1%>═════════</gradient>%mutethemes_color_3%═<gradient:%mutethemes_color_3%:%mutethemes_color_1%>═══════╝</gradient>'
+status:
+  countdown:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Air Drop %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_1%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_1%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  active:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Лутание %mutethemes_color_15%({time})'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_1%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_1%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  cleanup:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент закончился, удаление через {time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps''>[{coords}]</click></hover>'
+placement-messages:
+  wrong-world: '%mutethemes_color_1%[!] %mutethemes_color_25%Установить можно только в обычном мире.'
+  too-low: '%mutethemes_color_1%[!] %mutethemes_color_25%Минимальная высота: {min_y}'
+  too-high: '%mutethemes_color_1%[!] %mutethemes_color_25%Максимальная высота: {max_y}'
+placement:
+  world: world
+  min-y: 30
+  max-y: 120
+  zone-radius: 25
+zone-flags:
+  build: allow
+  block-break: deny
+item:
+  glow: true
+  name: <gradient:#ff1515:#ff9800>[★] Аи</gradient><#ffa50e>р<gradient:#ffb21d:#ffda48>дроп</gradient>
+  lore:
+    - <#ff9800>➥ Установите<#ffffe6>, чтобы отправить
+    - <#ffffe6>сигнал в воздух для
+    - <#ffffe6>призыва <#ffda48>Аирдропа
+  material: REDSTONE_TORCH
+airdrop:
+  crate: BARREL
+  fall:
+    ticks: 105
+    height: 39
+  cooldown-seconds: 20
+  cooling-item:
+    material: BLAZE_POWDER
+    name: <gradient:#181818:#ff5300>[★] Предмет еще не остыл</gradient>
+    lore: []
+  particles:
+    signal:
+      type: DUST
+      count: 6
+      spread: 0.1 0.4 0.1
+      speed: 0
+      color: FF1515
+    landing:
+      type: EXPLOSION
+      count: 3
+      spread: 0.5 0.3 0.5
+      speed: 0
+  debris:
+    block: PODZOL
+    count: 15
+    spread: 1.4
+  sounds:
+    called: BLOCK_LAVA_EXTINGUISH 1.0 1.0
+    landing: BLOCK_LAVA_EXTINGUISH 1.0 1.0
+    item-add: BLOCK_LAVA_EXTINGUISH 0.8 1.2
+  timings:
+    lit-delay: 1
+    throw-delay: 3
+    fall-seconds: 5
+    item-add: 10

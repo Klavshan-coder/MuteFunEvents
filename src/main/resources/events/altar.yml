@@ -1,0 +1,166 @@
+enabled: true
+name: Алтарь нежити
+chest-title: Алтарь нежити
+radius: 10
+gps: false
+teleport: false
+close-chests: true
+show-in-list: true
+timers:
+  announce: 0
+  countdown: 30
+  active: 600
+  cleanup: 10
+countdown-sound:
+  seconds: 5
+  sound: ''
+spawn-sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+bossbar:
+  enabled: true
+  color: RED
+  overlay: SEGMENTED_20
+  titles:
+    countdown: '%mutethemes_color_21%Алтарь нежити %mutethemes_color_15%- открывает врата :%mutethemes_color_21% {seconds} сек'
+    active: '%mutethemes_color_21%Алтарь нежити %mutethemes_color_15%- осталось мобов: %mutethemes_color_25%{alive}%mutethemes_color_21%/%mutethemes_color_25%{total} %mutethemes_color_28%|%mutethemes_color_21% {seconds} сек'
+    cleanup: '%mutethemes_color_21%Алтарь нежити %mutethemes_color_15%- закрывается:%mutethemes_color_21% {seconds} сек'
+hologram:
+  enabled: false
+  offset: 0.5 1.5 0.5
+  spacing: 0.25
+  lines: {}
+broadcast:
+  spawn:
+    - ' <gradient:%mutethemes_color_3%:%mutethemes_color_1%>╔══════════</gradient>%mutethemes_color_1% [Алтарь нежити] <gradient:%mutethemes_color_1%:%mutethemes_color_3%>══════════</gradient>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25% Призван игроком%mutethemes_color_2% {player}'
+    - '%mutethemes_color_3% ║%mutethemes_color_25% на координатах%mutethemes_color_2% <hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_2%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>%mutethemes_color_25%'
+    - ' <gradient:%mutethemes_color_3%:%mutethemes_color_1%>╚══════════════</gradient><gradient:%mutethemes_color_1%:%mutethemes_color_3%>══════════════╝</gradient>'
+status:
+  countdown:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Алтарь нежити %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_2%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  active:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Призыв нежити %mutethemes_color_15%({time})'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_2%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  cleanup:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент закончился, удаление через {time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps''>[{coords}]</click></hover>'
+placement-messages:
+  wrong-world: '%mutethemes_color_1%[!] %mutethemes_color_25%Установить можно только в обычном мире.'
+  too-low: '%mutethemes_color_1%[!] %mutethemes_color_25%Минимальная высота: {min_y}'
+  too-high: '%mutethemes_color_1%[!] %mutethemes_color_25%Максимальная высота: {max_y}'
+placement:
+  world: world
+  min-y: 30
+  max-y: 120
+  zone-radius: 25
+  schematic: altar.schem
+  paste-air: true
+region-flags:
+  pvp: allow
+  build: deny
+  block-break: deny
+  block-place: deny
+  tnt: deny
+  lighter: deny
+  creeper-explosion: deny
+  ghast-fireball: deny
+  other-explosion: deny
+  enderman-grief: deny
+  fire-spread: deny
+  snowman-trails: deny
+  ravager-grief: deny
+  lava-fire: deny
+  water-flow: deny
+  lava-flow: deny
+  ice-melt: deny
+  chest-access: deny
+zone-flags:
+  build: allow
+  block-break: deny
+item:
+  glow: true
+  name: <gradient:#333333:#3db485>[★] Алтар</gradient><#36ad83>ь<gradient:#2ea681:#017d73> Нежити</gradient>
+  lore:
+    - <#23a392>➥ Установите<#ffffe6>, чтобы появился
+    - <#ffffe6>портал в преисподнюю,
+    - <#ffffe6>призывающий <#3db485>Монстров
+  material: END_PORTAL_FRAME
+altar:
+  fallback-block: POLISHED_BLACKSTONE_BRICKS
+  mobs:
+    count: 30
+    spawn-seconds: 10
+    ambient-chance: 7
+    flight:
+      height: 3.0
+      up-ticks: 15
+      side-ticks: 20
+    list:
+      - type: WITHER_SKELETON
+        health: 40
+        damage: 8
+        name: <#ffff00>{health}<gray>/%mutethemes_color_26%{max_health}
+      - type: ENDERMAN
+        health: 50
+        damage: 6
+        name: <#ffff00>{health}<gray>/%mutethemes_color_26%{max_health}
+      - type: EVOKER
+        health: 75
+        damage: 10
+        name: <#ffff00>{health}<gray>/%mutethemes_color_26%{max_health}
+      - type: VINDICATOR
+        health: 75
+        damage: 12
+        name: <#ffff00>{health}<gray>/%mutethemes_color_26%{max_health}
+      - type: VEX
+        health: 35
+        damage: 12
+        name: <#ffff00>{health}<gray>/%mutethemes_color_26%{max_health}
+  reward:
+    money-min: 300000
+    money-max: 500000
+    message: '%mutethemes_color_14%[$] %mutethemes_color_25%Вы получили %mutethemes_color_2%${money} %mutethemes_color_25%с моба'
+    drop-chance: 50
+  particles:
+    spawn:
+      type: EXPLOSION_NORMAL
+      count: 50
+      spread: 10 10 10
+      speed: 0
+      offset: 0 -1 0
+    finish:
+      type: EXPLOSION_NORMAL
+      count: 50
+      spread: 10 10 10
+      speed: 0
+      offset: 0 -1 0
+    fly:
+      type: REDSTONE
+      count: 1
+      spread: 0 0 0
+      speed: 0
+      color: '000000'
+    land:
+      type: REDSTONE
+      count: 1
+      spread: 0 0 0
+      speed: 0
+      color: FFFFFF
+  debris:
+    enabled: true
+    block: POLISHED_BLACKSTONE_BRICKS
+    count: 101
+    power: 1.3
+    spread: 1.0
+    lift-min: 0.2
+    lift-max: 1.4
+  timings:
+    place: 5
+    stop-animation: 5
+    no-mobs-timeout: 30
+  sounds:
+    place: BLOCK_STONE_PLACE 1.0 1.0
+    finish: ENTITY_GENERIC_EXPLODE 20 0.8

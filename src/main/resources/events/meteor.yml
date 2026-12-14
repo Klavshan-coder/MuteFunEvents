@@ -1,0 +1,343 @@
+enabled: true
+name: Метеоритный дождь
+chest-title: '%mutethemes_color_26%Метеорит'
+radius: 50
+gps: true
+teleport: true
+close-chests: true
+show-in-list: true
+timers:
+  announce: 180
+  countdown: 300
+  active: 60
+  cleanup: 0
+countdown-sound:
+  seconds: 5
+  sound: BLOCK_NOTE_BLOCK_PLING 1 0.9
+spawn-sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+bossbar:
+  enabled: true
+  color: RED
+  overlay: SEGMENTED_20
+  titles:
+    countdown: '%mutethemes_color_21%Метеоритный дождь %mutethemes_color_15%- До открытия: %mutethemes_color_21%{seconds} сек'
+    active: '%mutethemes_color_21%Метеоритный дождь %mutethemes_color_15%- Сундуки открыты: %mutethemes_color_21%{seconds} сек'
+    cleanup: '%mutethemes_color_21%Метеоритный дождь %mutethemes_color_15%- До удаления: %mutethemes_color_21%{seconds} сек'
+hologram:
+  enabled: false
+  offset: 0.5 1.5 0.5
+  spacing: 0.25
+  lines:
+    countdown:
+      - '%mutethemes_color_28%Сундук закрыт'
+    active:
+      - '%mutethemes_color_28%Сундук открыт'
+    cleanup:
+      - '%mutethemes_color_28%Сундук закрыт'
+broadcast:
+  announce:
+    - ' %mutethemes_color_3%╔%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╗'
+    - ' %mutethemes_color_3%║'
+    - ' %mutethemes_color_3%║%mutethemes_color_25%     %mutethemes_color_1%<obf>|||</obf>%mutethemes_color_1%   [Метеоритный дождь]   %mutethemes_color_1%<obf>|||</obf>'
+    - ' %mutethemes_color_3%║%mutethemes_color_25%   Появится уже через%mutethemes_color_15% 3 минуты!'
+    - ' %mutethemes_color_3%║'
+    - ' %mutethemes_color_3%╚%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╝'
+  spawn:
+    - ' %mutethemes_color_3%╔%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╗'
+    - ' %mutethemes_color_3%║'
+    - ' %mutethemes_color_3%║%mutethemes_color_25%     %mutethemes_color_1%<obf>|||</obf>%mutethemes_color_1%   [Метеоритный дождь]   %mutethemes_color_1%<obf>|||</obf>'
+    - ' %mutethemes_color_3%║%mutethemes_color_25%   Уровень лута: {rarity}'
+    - ' %mutethemes_color_3%║%mutethemes_color_25%   Появился на координатах <hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>%mutethemes_color_15%{coords}</click></hover>'
+    - ' %mutethemes_color_3%║'
+    - ' %mutethemes_color_3%╚%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╝'
+status:
+  countdown:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент появился, до начала %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  active:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус:%mutethemes_color_15% » Сундуки открыты!'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  cleanup:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент закончился, удаление через %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  announce:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Еще не появился, появится через %mutethemes_color_15%{time}'
+  removing:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: Удаление'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+placement:
+  mode: random
+  world: world
+  radius: 2500
+  min-y: 30
+  max-y: 120
+  fixed:
+    world: world
+    x: 0
+    y: 80
+    z: 0
+  schematic: meteor.schem
+  offset: 0 0 0
+  paste-air: true
+  clear-above: 20
+  chest-blocks:
+    - ENDER_CHEST
+  blocked-surfaces:
+    - WATER
+    - LAVA
+    - SNOW
+    - OAK_LEAVES
+    - SPRUCE_LEAVES
+    - BIRCH_LEAVES
+    - JUNGLE_LEAVES
+    - ACACIA_LEAVES
+    - DARK_OAK_LEAVES
+    - AZURE_BLUET
+    - ALLIUM
+    - BLUE_ORCHID
+    - POPPY
+    - DANDELION
+    - SEAGRASS
+    - DEAD_BUSH
+    - FERN
+    - SHORT_GRASS
+    - RED_MUSHROOM
+    - BROWN_MUSHROOM
+    - LILY_OF_THE_VALLEY
+    - CORNFLOWER
+    - OXEYE_DAISY
+    - PINK_TULIP
+    - WHITE_TULIP
+    - ORANGE_TULIP
+    - RED_TULIP
+    - LARGE_FERN
+    - TALL_GRASS
+    - PEONY
+    - ROSE_BUSH
+    - SUNFLOWER
+    - LILAC
+    - CACTUS
+    - SUGAR_CANE
+    - KELP
+    - LILY_PAD
+  blocked-biomes:
+    - OCEAN
+    - RIVER
+    - WINDSWEPT_HILLS
+    - LUKEWARM_OCEAN
+    - FOREST
+    - SWAMP
+    - BEACH
+  terrain:
+    floor-check:
+      enabled: false
+      radius: 4
+      step: 3
+    air-check:
+      enabled: false
+      radius: 5
+      height: 4
+      step: 2
+region-flags:
+  pvp: allow
+  build: deny
+  block-break: deny
+  block-place: deny
+  tnt: deny
+  lighter: deny
+  creeper-explosion: deny
+  ghast-fireball: deny
+  other-explosion: deny
+  enderman-grief: deny
+  fire-spread: deny
+  snowman-trails: deny
+  ravager-grief: deny
+  lava-fire: deny
+  water-flow: deny
+  lava-flow: deny
+  ice-melt: deny
+  chest-access: deny
+meteor:
+  impact-blocks:
+    - BEDROCK
+  count:
+    fixed: true
+    amount: 1
+    min: 1
+    max: 3
+  body:
+    size: 3
+    pitch: 0.622
+    core-radius: 1.0
+    edge-radius: 1.5
+    edge-chance: 30
+  blocks:
+    - BLACKSTONE
+    - GILDED_BLACKSTONE
+    - NETHER_GOLD_ORE
+    - MAGMA_BLOCK
+    - CRYING_OBSIDIAN
+  fall:
+    height: 70
+    speed: 1.8
+    tilt-min: 0.3
+    tilt-max: 0.6
+    interval: 5
+    max-seconds: 10
+  impact:
+    radius: 5
+    max-damage: 20
+  drops:
+    chance: 70
+    lift: 0.2
+    spread: 0.1
+  item-trail:
+    type: SMOKE_NORMAL
+    count: 1
+    spread: 0.1 0.1 0.1
+    speed: 0
+    enabled: true
+    period-ticks: 1
+    max-seconds: 3
+    stop-on-ground: true
+    burning: true
+  break:
+    sequence:
+      - CRYING_OBSIDIAN
+      - BLACKSTONE
+      - GILDED_BLACKSTONE
+      - NETHER_GOLD_ORE
+      - MAGMA_BLOCK
+    step-seconds: 0.7
+    glass:
+      material: WHITE_STAINED_GLASS
+      count: 10
+      height: -1.6
+      lifetime: 1.9
+      speed: 0.6
+      lift: 0.07
+      drag: 0.92
+    magma:
+      material: MAGMA_BLOCK
+      lifetime: 1.5
+      fall-start: 0.75
+      speed-min: 0.09
+      speed-max: 0.13
+      drag: 0.92
+      fall-speed: 0.1
+      spread: 0.32
+      height: -1.1
+      burst-height: 2.0
+  particles:
+    trail-height: 1.1
+    trail-fire:
+      type: FLAME
+      count: 6
+      spread: 1.1 1.1 1.1
+      speed: 0.25
+    trail-smoke:
+      type: SMOKE_LARGE
+      count: 6
+      spread: 1.1 1.1 1.1
+      speed: 0
+    blast:
+      type: EXPLOSION_HUGE
+      count: 1
+      spread: 1.6 1.6 1.6
+      speed: 0
+    smoke:
+      type: SMOKE_NORMAL
+      count: 18
+      spread: 1 1 1
+      speed: 2
+    sparks:
+      type: END_ROD
+      count: 90
+      spread: 0 0 0
+      speed: 1
+    cloud:
+      type: CLOUD
+      count: 3
+      spread: 0.2 0.2 0.2
+      speed: 0.02
+      repeat: 10
+    shatter:
+      type: ITEM_CRACK
+      count: 145
+      spread: 0.6 0.6 0.6
+      speed: 0.1
+      steps: 7
+    break-step:
+      smoke1:
+        type: SMOKE_NORMAL
+        count: 18
+        spread: 0 0 0
+        speed: 0.2
+        offset: 0.5 0.5 0.5
+      smoke2:
+        type: SMOKE_NORMAL
+        count: 18
+        spread: 0 0 0
+        speed: 0.2
+        offset: 0.5 0.5 0.5
+      smoke3:
+        type: SMOKE_NORMAL
+        count: 18
+        spread: 0 0 0
+        speed: 0.2
+        offset: 0.5 0.5 0.5
+      lava:
+        type: LAVA
+        count: 6
+        spread: 0 0 0
+        speed: 0
+        offset: 0.5 1.5 0.5
+    finale-rods:
+      type: END_ROD
+      count: 1
+      spread: 0 0 0
+      speed: 0
+      lines: 10
+      points: 20
+      step-min: 0.12
+      step-max: 0.5
+      jitter: 0.5
+    finale-ring:
+      type: LARGE_SMOKE
+      count: 4
+      spread: 0.3 0.3 0.3
+      speed: 0
+      rings: 10
+      radius-min: 5.1
+      radius-max: 7.4
+      y-min: -0.5
+      y-max: 0.35
+    sparkle:
+      type: END_ROD
+      count: 10
+      spread: 0.03 0.03 0.03
+      speed: 0.01
+    shard-spawn:
+      type: SPELL_WITCH
+      count: 1
+      spread: 0 0 0
+      speed: 0
+    shard-fly:
+      type: CRIT
+      count: 1
+      spread: 0 0 0
+      speed: 0
+    shard-fall:
+      type: SMOKE_NORMAL
+      count: 1
+      spread: 0 0 0
+      speed: 0
+  sounds:
+    shards: ENTITY_WITHER_SHOOT 0.4 2
+    impact: ENTITY_GENERIC_EXPLODE 1 1
+    break: BLOCK_BASALT_BREAK 1 1

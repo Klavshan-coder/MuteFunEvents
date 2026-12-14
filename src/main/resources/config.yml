@@ -1,0 +1,175 @@
+schedule:
+  enabled: true
+  timezone: Europe/Moscow
+  times:
+    - 00:00
+    - 00:45
+    - 01:30
+    - 02:15
+    - 03:00
+    - 03:45
+    - 04:30
+    - 05:15
+    - 06:00
+    - 06:45
+    - 07:30
+    - 08:15
+    - 09:00
+    - 09:45
+    - '10:30'
+    - '11:15'
+    - '12:00'
+    - '12:45'
+    - '13:30'
+    - '14:15'
+    - '15:00'
+    - '15:45'
+    - '16:30'
+    - '17:15'
+    - '18:00'
+    - '18:45'
+    - '19:30'
+    - '20:15'
+    - '21:00'
+    - '21:45'
+    - '22:30'
+    - '23:15'
+  event-chance: 80
+  vote-chance: 20
+spawn-search:
+  pool-size: 6
+  refill-ticks: 200
+  attempts: 4
+  history: 20
+  min-distance: 256
+  fill-millis: 3000
+  sync-millis: 1500
+  cluster-size: 128
+  cluster-points: 24
+  water-margin: 2
+  ring-margin: 6
+  ring-points: 16
+  spread-factor: 2
+  relax-factor: 3
+  default-reach: 16
+chests:
+  rows: 6
+  items:
+    min: 30
+    max: 50
+  take-cooldown-ticks: 10
+  real-items: false
+  fill:
+    per-step: 2
+    period-ticks: 1
+  sounds:
+    open: BLOCK_CHEST_OPEN 0.8 1
+    locked: BLOCK_CHEST_LOCKED 0.3 0.7
+    take: BLOCK_SOUL_SOIL_BREAK 1 0.9
+  decoys:
+    enabled: true
+    max: 4
+    materials:
+      - NAUTILUS_SHELL
+      - PHANTOM_MEMBRANE
+      - GUNPOWDER
+      - GRAY_DYE
+    names:
+      - '%mutethemes_color_21%Богатое сокровище'
+      - '%mutethemes_color_2%Рога мамонта'
+      - '%mutethemes_color_2%Битая ваза'
+      - '%mutethemes_color_15%Кость пирата'
+vote:
+  enabled: true
+  duration: 60
+  chosen:
+    color: '%mutethemes_color_1%'
+    status: '%mutethemes_color_1%Ваш выбор!'
+  idle:
+    color: '%mutethemes_color_28%'
+    status: ''
+permissions:
+  use: mutefunevents.use
+  admin: mutefunevents.admin
+rarities:
+  common:
+    name: <#eb996a>Обычный
+    weight: 0
+    stars: '%mutethemes_color_28%[<#eb996a>★%mutethemes_color_28%★★★★%mutethemes_color_28%]'
+  solid:
+    name: <#eb996a>Солидный
+    weight: 30
+    stars: '%mutethemes_color_28%[<#eb996a>★★%mutethemes_color_28%★★★%mutethemes_color_28%]'
+  rich:
+    name: <#e65400>Богатый
+    weight: 18
+    stars: '%mutethemes_color_28%[<#e65400>★★★%mutethemes_color_28%★★%mutethemes_color_28%]'
+  elite:
+    name: <#fb0000>Элитный
+    weight: 9
+    stars: '%mutethemes_color_28%[<#fb0000>★★★★%mutethemes_color_28%★%mutethemes_color_28%]'
+  legendary:
+    name: <gradient:#adff00:#ff7400>Легендарный</gradient>
+    weight: 3
+    stars: <dark_gray>[<gradient:#adff00:#ff7400>★★★★★</gradient><dark_gray>]
+  random:
+    name: <#abfb00>С<#b5f400>л<#c0ee00>у<#cae700>ч<#d4e000>а<#ded900>й<#e9d300>н<#f3cc00>ы<#fdc500>й
+    weight: 0
+    stars: ''
+  none:
+    name: <#eb996a>Обычный
+    weight: 0
+    stars: '%mutethemes_color_28%[<#eb996a>★%mutethemes_color_28%★★★★%mutethemes_color_28%]'
+restore-effects:
+  enabled: true
+  max-blocks: 80
+  particles: 8
+  spread: 0.2
+  volume: 0.05
+  pitch: 1.2
+  sound-every: 2
+gps:
+  enabled: true
+  command: gps {coords}
+teleport:
+  enabled: true
+  min-distance: 30
+  max-distance: 60
+  cooldown: 60
+theme-fallback:
+  color_1: '&#FF1A1A'
+  color_2: '&#FF471A'
+  color_3: '&#CC0000'
+  color_4: '&#CC0000'
+  color_5: '&#CC0000'
+  color_6: '&#CC0000'
+  color_7: '&#CC0000'
+  color_8: '&#CC0000'
+  color_9: '&#CC0000'
+  color_10: '&#CC0000'
+  color_11: '&#CC0000'
+  color_12: '&#CC0000'
+  color_13: '&#CC0000'
+  color_14: '&#FF471A'
+  color_15: '&#FFD6CC'
+  color_16: '&#FF471A'
+  color_17: '&#FF471A'
+  color_18: '&#FF471A'
+  color_19: '&#FF471A'
+  color_20: '&#FF471A'
+  color_21: '&#FF1A1A'
+  color_22: '&#CC0000'
+  color_23: '&#CC0000'
+  color_24: '&#FF471A'
+  color_25: '&#FFFFFF'
+  color_26: '&#FF1A1A'
+  color_27: '&#FFD6CC'
+  color_28: '&#AAAAAA'
+  color_29: '&#FF471A'
+  color_30: '&#FF471A'
+  color_31: RED_STAINED_GLASS_PANE
+  color_32: ORANGE_STAINED_GLASS_PANE
+  color_33: '&#CC0000'
+  color_34: '&#FF471A'
+menus:
+  resource-pack: false

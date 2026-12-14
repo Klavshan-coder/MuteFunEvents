@@ -1,0 +1,225 @@
+enabled: true
+name: Мистический сундук
+chest-title: <dark_purple>Мистический сундук
+radius: 10
+gps: false
+teleport: false
+close-chests: true
+show-in-list: true
+timers:
+  announce: 0
+  countdown: 300
+  active: 60
+  cleanup: 0
+countdown-sound:
+  seconds: 5
+  sound: BLOCK_NOTE_BLOCK_PLING 1 0.9
+spawn-sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+bossbar:
+  enabled: true
+  color: RED
+  overlay: SEGMENTED_20
+  titles:
+    countdown: '%mutethemes_color_15%Мистик откроется через %mutethemes_color_21%{seconds} сек'
+    active: '%mutethemes_color_15%Мистик открыт. До удаления: %mutethemes_color_21%{seconds} сек'
+    cleanup: '%mutethemes_color_15%Мистик открыт. До удаления: %mutethemes_color_21%{seconds} сек'
+hologram:
+  enabled: true
+  offset: 0.5 1.7 0.5
+  spacing: 0.25
+  lines:
+    countdown:
+      - '%mutethemes_color_1%[Мистический Сундук]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Идёт активация. %mutethemes_color_1%<obf>|||</obf>'
+      - '%mutethemes_color_1%До открытия: %mutethemes_color_1%{seconds} сек'
+    active:
+      - '%mutethemes_color_1%[Мистический Сундук]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Открыт! %mutethemes_color_1%<obf>|||</obf>'
+    cleanup:
+      - '%mutethemes_color_1%[Мистический Сундук]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Удаление. %mutethemes_color_1%<obf>|||</obf>'
+  bottom: 2.0
+broadcast:
+  spawn:
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╔═══╦═╦══╦═╦══╦══╦══╦══╗</gradient>
+    - '%mutethemes_color_3% ║'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%     <obf>%mutethemes_color_1%|||</obf>%mutethemes_color_1%   [Мистический сундук]   <obf>%mutethemes_color_1%|||</obf>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Уровень лута:%mutethemes_color_15% {rarity}'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Призван игроком:%mutethemes_color_15% {player}'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Появился на координатах%mutethemes_color_15% <hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>%mutethemes_color_15%{coords}</click></hover>'
+    - '%mutethemes_color_3% ║'
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╚═══╩═╩══╩═╩══╩══╩══╩══╝</gradient>
+status:
+  countdown:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Идёт активация, до открытия {time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Призвал: %mutethemes_color_15%{player}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps''>[{coords}]</click></hover>'
+  active:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Сундук открыт ({time})'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Призвал: %mutethemes_color_15%{player}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps''>[{coords}]</click></hover>'
+  cleanup:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент закончился, удаление через %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_2%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  removing:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: Удаление'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_2%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+placement-messages:
+  wrong-world: '%mutethemes_color_1%[!] %mutethemes_color_25%Установить можно только в обычном мире.'
+  too-low: '%mutethemes_color_1%[!] %mutethemes_color_25%Минимальная высота: {min_y}'
+  too-high: '%mutethemes_color_1%[!] %mutethemes_color_25%Максимальная высота: {max_y}'
+placement:
+  world: world
+  min-y: 30
+  max-y: 120
+  zone-radius: 25
+zone-flags:
+  build: allow
+  block-break: deny
+real-items: false
+item:
+  glow: true
+  name: <bold><#950000><obf>xxx</obf> <#a20000>С<#b00000>и<#bd0000>г<#ca0000>н<#d70000>а<#e50000>л<#f20000>ь<#ff0000>н<#f20000>ы<#e50000>й <#d70000>о<#ca0000>г<#bd0000>о<#b00000>н<#a20000>ь <#950000><obf>xxx</obf></bold>
+  lore:
+    - '<#ffffe6>Уровень лута: {rarity}'
+    - ''
+    - <#aaaaaa>При помощи этого предмета
+    - <#aaaaaa>можно призвать оригинальный
+    - <#aaaaaa>Мистический Сундук!
+    - <blue>MuteFunEvents
+  materials:
+    random: SOUL_CAMPFIRE
+    common: CAMPFIRE
+    rich: CAMPFIRE
+    legendary: SOUL_CAMPFIRE
+mystic:
+  chest-block: ENDER_CHEST
+  appear-delay: 1.4
+  rings:
+    countdown:
+      offset: 0.5 0.1 0.5
+      radius: 1.0
+      rotation: 4
+      spinner:
+        type: FLAME
+        count: 0
+        spread: 0 0 0
+        speed: 0
+        points: 4
+        spin: 4.5
+      outline:
+        type: SMOKE_NORMAL
+        count: 0
+        spread: 0 0 0
+        speed: 0
+        points: 26
+    active:
+      offset: 0.5 0.1 0.5
+      radius: 1.0
+      rotation: 4
+      spinner:
+        type: SPELL_WITCH
+        count: 0
+        spread: 0 0 0
+        speed: 0
+        points: 4
+        spin: 4.5
+      outline:
+        type: DRAGON_BREATH
+        count: 0
+        spread: 0 0 0
+        speed: 0
+        points: 26
+    cleanup:
+      offset: 0.5 0.1 0.5
+      radius: 1.0
+      rotation: 4
+      spinner:
+        type: SPELL_WITCH
+        count: 0
+        spread: 0 0 0
+        speed: 0
+        points: 4
+        spin: 4.5
+      outline:
+        type: DRAGON_BREATH
+        count: 0
+        spread: 0 0 0
+        speed: 0
+        points: 26
+  bursts:
+    appear:
+      soul:
+        type: SOUL
+        count: 100
+        spread: 0 0 0
+        speed: 0.09
+        offset: 0.5 0.5 0.5
+      rod:
+        type: END_ROD
+        count: 100
+        spread: 0 0 0
+        speed: 0.09
+        offset: 0.5 0.5 0.5
+    open:
+      cloud:
+        type: SOUL
+        count: 100
+        spread: 0.3 0.3 0.3
+        speed: 0
+        offset: 0.5 0.8 0.5
+      wave:
+        type: SOUL
+        count: 100
+        spread: 0 0 0
+        speed: 0.15
+        offset: 0.5 0.8 0.5
+    vanish:
+      smoke:
+        type: SMOKE_LARGE
+        count: 75
+        spread: 0.1 0.1 0.1
+        speed: 0.1
+        offset: 0.5 0.5 0.5
+  sounds:
+    appear:
+      - ENTITY_VEX_AMBIENT 1 0.65
+      - ENTITY_EVOKER_CAST_SPELL 1 0.8
+    open: BLOCK_CHEST_OPEN 0.8 1
+    vanish: ENTITY_GENERIC_EXTINGUISH_FIRE 1 1
+  firework:
+    enabled: true
+    height: 2.5
+    power: 2
+    effects:
+      - shape: BALL_LARGE
+        trail: true
+        flicker: true
+        colors:
+          - CC0000
+          - CC6000
+        fade:
+          - '800000'
+          - '804000'
+      - shape: BURST
+        trail: true
+        flicker: true
+        colors:
+          - CC6000
+          - CCAA00
+        fade:
+          - '804000'
+          - '808000'
+      - shape: STAR
+        trail: true
+        flicker: true
+        colors:
+          - CC6000
+          - CCAA00
+        fade:
+          - '804000'
+          - '808000'

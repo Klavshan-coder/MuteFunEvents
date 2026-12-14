@@ -1,0 +1,97 @@
+commands:
+  usage:
+    - '%mutethemes_color_1%[Ивенты]'
+    - '%mutethemes_color_2%/event delay %mutethemes_color_25%— расписание и состояние ивентов'
+    - '%mutethemes_color_2%/event gps %mutethemes_color_25%— маршрут к активному ивенту'
+    - '%mutethemes_color_2%/event rtp %mutethemes_color_25%— телепортация к ивенту'
+    - '%mutethemes_color_2%/event vote %mutethemes_color_25%— голосование за следующий ивент'
+  admin-usage:
+    - '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Администрирование'
+    - '%mutethemes_color_2%/event start <ивент|random> %mutethemes_color_25%— запустить ивент'
+    - '%mutethemes_color_2%/event stop <ивент|all> %mutethemes_color_25%— остановить ивент'
+    - '%mutethemes_color_2%/event startvote %mutethemes_color_25%— начать голосование'
+    - '%mutethemes_color_2%/event give <игрок> <мини-ивент> [редкость] [кол-во] %mutethemes_color_25%— выдать предмет'
+    - '%mutethemes_color_2%/event loot <таблица> %mutethemes_color_25%— редактор лута'
+    - '%mutethemes_color_2%/event souls [игрок] %mutethemes_color_25%— Собиратель душ'
+    - '%mutethemes_color_2%/event adrez point <easy|hard> %mutethemes_color_25%— точка моба резни'
+    - '%mutethemes_color_2%/event deathchest %mutethemes_color_25%— точка сундука смерти'
+    - '%mutethemes_color_2%/event endpoint %mutethemes_color_25%— точка награды Энда'
+    - '%mutethemes_color_2%/event reload %mutethemes_color_25%— перезагрузить конфиги'
+  no-permission: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Недостаточно прав.'
+  player-only: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Команда доступна только игроку.'
+  player-not-found: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Игрок %mutethemes_color_15%{player} %mutethemes_color_25%не в сети.'
+  unknown-event: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Ивент %mutethemes_color_15%{event} %mutethemes_color_25%не найден.'
+  event-disabled: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Ивент %mutethemes_color_15%{event} %mutethemes_color_25%выключен в конфиге.'
+  already-running: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Ивент %mutethemes_color_15%{event} %mutethemes_color_25%уже идёт.'
+  start-failed: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Не получилось запустить %mutethemes_color_15%{event}%mutethemes_color_25%, подробности в консоли.'
+  started: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Ивент %mutethemes_color_15%{event} %mutethemes_color_25%запущен.'
+  stopped: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Ивент %mutethemes_color_15%{event} %mutethemes_color_25%остановлен.'
+  nothing-to-stop: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Нечего останавливать.'
+  reloaded: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%%mutethemes_color_14%Конфиги перезагружены.'
+  reload-failed: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%%mutethemes_color_21%В конфигах ошибка%mutethemes_color_25%, оставлены прошлые настройки. Смотри консоль.'
+  item-given: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%%mutethemes_color_15%{player} %mutethemes_color_25%получил %mutethemes_color_15%{event} %mutethemes_color_28%x{amount}'
+  not-placeable: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%%mutethemes_color_15%{event} %mutethemes_color_25%нельзя выдать предметом.'
+loot:
+  unknown-table: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Таблицы: %mutethemes_color_15%{tables}'
+  saved: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Таблица %mutethemes_color_15%{table} %mutethemes_color_25%сохранена %mutethemes_color_28%({count} шт.)'
+  editor-title: '%mutethemes_color_3%Лут %mutethemes_color_28%┃ %mutethemes_color_2%{table}'
+schedule:
+  header: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Текущие события'
+  next:
+    - '%mutethemes_color_28%Следующий ивент через %mutethemes_color_15%{time}'
+  disabled:
+    - '%mutethemes_color_28%Автозапуск ивентов выключен'
+gps:
+  no-events: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%В этом мире пока нет доступных ивентов. До следующего: %mutethemes_color_2%/event delay'
+  target: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Компас указывает на %mutethemes_color_15%{name}%mutethemes_color_25%: {coords}'
+teleport:
+  no-events: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Сейчас нет ивентов с телепортом. Ближайший: %mutethemes_color_15%/event list'
+  cooldown: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Телепорт снова будет доступен через %mutethemes_color_15%{time}'
+  failed: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Безопасное место не найдено, попробуй ещё раз.'
+  success: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Ты недалеко от ивента %mutethemes_color_15%{name}'
+vote:
+  started:
+    - ' %mutethemes_color_3%╔%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╗'
+    - ' %mutethemes_color_3%║'
+    - ' %mutethemes_color_3%║%mutethemes_color_25%     %mutethemes_color_2%<obf>|||</obf>%mutethemes_color_2%  [Голосование]   %mutethemes_color_2%<obf>|||</obf>'
+    - ' %mutethemes_color_3%║%mutethemes_color_25%   Голосование за следующий ивент'
+    - ' %mutethemes_color_3%║%mutethemes_color_25%   Нажми и голосуй: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_1%Нажмите, %mutethemes_color_15%чтобы открыть меню.''><click:run_command:''/event vote''>[Голосовать]</click></hover>'
+    - ' %mutethemes_color_3%║'
+    - ' %mutethemes_color_3%╚%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╝'
+  inactive: '%mutethemes_color_1%Нет голосований'
+  accepted: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Голос за %mutethemes_color_15%{name} %mutethemes_color_25%принят.'
+  results:
+    header:
+      - '%mutethemes_color_1%[Голосование завершено]'
+      - '%mutethemes_color_25%Шансы выбора следующего ивента:'
+    line: '%mutethemes_color_28%#{place} %mutethemes_color_25%{name} %mutethemes_color_2%— {percent}%'
+    empty: '%mutethemes_color_28%Никто не проголосовал'
+    order:
+      - death_chest
+      - meteor
+      - beacon
+      - volcano
+      - geyser
+      - massacre
+souls:
+  not-enough: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Нужно %mutethemes_color_15%{cost} %mutethemes_color_25%душ, у тебя %mutethemes_color_15%{owned}'
+  exchanged: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%%mutethemes_color_14%Обмен прошёл: %mutethemes_color_15%{cost} %mutethemes_color_25%душ'
+  empty: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Эта награда пока пуста.'
+massacre:
+  point-saved: <#6b00c1>точка {key} сохранена
+  point-failed: '<#6b00c1>не удалось сохранить точку: {error}'
+  command-blocked: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Команда %mutethemes_color_15%{command} %mutethemes_color_25%недоступна во время резни.'
+death-chest:
+  point-saved: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Точка сохранена: %mutethemes_color_15%{point}'
+  point-invalid: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Посмотри на блок сундука (до 6 блоков).'
+placement:
+  wrong-world: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Здесь %mutethemes_color_15%{event} %mutethemes_color_25%ставить нельзя.'
+  too-low: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Слишком низко, минимум %mutethemes_color_15%Y {min_y}'
+  too-high: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Слишком высоко, максимум %mutethemes_color_15%Y {max_y}'
+  occupied: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Рядом уже есть ивент.'
+  limit: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Достигнут лимит одновременно запущенных ивентов.'
+chest:
+  locked: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Сундук ещё закрыт.'
+end:
+  point-saved: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Точка награды Энда сохранена: %mutethemes_color_15%{point}'
+  point-invalid: '%mutethemes_color_1%[Ивенты] %mutethemes_color_25%Посмотри на блок, над которым появится сундук (до 6 блоков).'

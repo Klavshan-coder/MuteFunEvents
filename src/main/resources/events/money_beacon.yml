@@ -1,0 +1,139 @@
+enabled: true
+name: Загадочный маяк
+chest-title: Загадочный маяк
+radius: 2
+gps: false
+teleport: false
+close-chests: true
+show-in-list: false
+timers:
+  announce: 0
+  countdown: 60
+  active: 120
+  cleanup: 0
+countdown-sound:
+  seconds: 5
+  sound: ''
+spawn-sound: BLOCK_RESPAWN_ANCHOR_CHARGE 0.75 0.5
+bossbar:
+  enabled: false
+hologram:
+  enabled: true
+  offset: 0.5 4.05 0.5
+  spacing: 0.25
+  lines:
+    countdown:
+      - '%mutethemes_color_1%[Загадочный маяк]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Идёт активация. %mutethemes_color_1%<obf>|||</obf>'
+      - '%mutethemes_color_1%До открытия: %mutethemes_color_1%{seconds} сек'
+    active:
+      - '%mutethemes_color_2%[Загадочный маяк]'
+      - '%mutethemes_color_1%До закрытия: %mutethemes_color_15%{seconds} сек'
+    cleanup:
+      - '%mutethemes_color_2%[Загадочный маяк]'
+      - '%mutethemes_color_1%Ивент завершён'
+broadcast:
+  spawn:
+    - ' <gradient:%mutethemes_color_3%:%mutethemes_color_1%>╔══════════</gradient>%mutethemes_color_1% [Загадочный маяк] <gradient:%mutethemes_color_1%:%mutethemes_color_3%>══════════</gradient>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25% Призван игроком%mutethemes_color_15% {player}'
+    - '%mutethemes_color_3% ║%mutethemes_color_25% на координатах %mutethemes_color_15%<hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+    - <gradient:%mutethemes_color_3%:%mutethemes_color_1%> ╚═══════════</gradient>%mutethemes_color_3%═<gradient:%mutethemes_color_1%:%mutethemes_color_3%>══════════╝</gradient>
+status:
+  countdown:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Активация, до начала %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_2%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  active:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Активировался, до окончания %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_2%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  cleanup:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент закончился, удаление через {time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps''>[{coords}]</click></hover>'
+placement-messages:
+  wrong-world: '%mutethemes_color_1%[!] %mutethemes_color_25%Установить можно только в обычном мире.'
+  too-low: '%mutethemes_color_1%[!] %mutethemes_color_25%Минимальная высота: {min_y}'
+  too-high: '%mutethemes_color_1%[!] %mutethemes_color_25%Максимальная высота: {max_y}'
+placement:
+  world: world
+  min-y: 30
+  max-y: 120
+  zone-radius: 25
+region-flags:
+  pvp: allow
+  build: deny
+  block-break: deny
+  block-place: deny
+  lighter: deny
+  enderman-grief: deny
+  fire-spread: deny
+  snowman-trails: deny
+  ravager-grief: deny
+  lava-fire: deny
+  water-flow: deny
+  lava-flow: deny
+  ice-melt: deny
+  chest-access: deny
+  tnt: deny
+  creeper-explosion: deny
+  ghast-fireball: deny
+  other-explosion: deny
+zone-flags:
+  build: allow
+  block-break: deny
+item:
+  material: BEACON
+  glow: true
+  name: Загадочный маяк
+  lore: []
+beacon:
+  limit: 10
+  block: BEACON
+  finish-radius: 2
+  sounds:
+    place: BLOCK_STONE_PLACE 1.0 1.0
+    finish: ENTITY_GENERIC_EXPLODE 1.0 0.8
+payout:
+  interval: 2
+  radius: 25
+  max: 20000
+  falloff: 3
+  message: '%mutethemes_color_1%[$] %mutethemes_color_25%Вы получили %mutethemes_color_15%{money}$ %mutethemes_color_25%от %mutethemes_color_2%Загадочного маяка%mutethemes_color_25%!'
+  per-online: 200
+  by-online:
+    0: 2000
+    10: 4000
+    30: 6000
+    60: 8000
+    100: 10000
+  ignore:
+    non-survival: true
+    flying: false
+    allow-flight: false
+    invulnerable: false
+    vanished: true
+  flight:
+    enabled: true
+    interval: 10
+    blocked: '%mutethemes_color_21%[Маяк] %mutethemes_color_25%Отключите полёт и приземлитесь, чтобы получать награды.'
+    allowed: '%mutethemes_color_2%[Маяк] %mutethemes_color_25%Вы летите в зоне маяка. Награда зависит от расстояния до него.'
+animation:
+  enabled: true
+  branches: 8
+  length: 12.5
+  timing:
+    delay: 19
+    period: 1
+  terrain:
+    spacing: 0.6
+    vertical-spacing: 0.5
+    hang-jitter: 0.15
+    yaw-jitter: 6.28
+    ground-search:
+      up: 2
+      down: 2
+  materials:
+    root: FIRE_CORAL_BLOCK
+    flash: HORN_CORAL_BLOCK
+    hidden: BLACK_CONCRETE_POWDER

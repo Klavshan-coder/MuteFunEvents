@@ -1,0 +1,61 @@
+title: '%mutethemes_color_1%[{seconds}] %mutethemes_color_2%Голосование за ивент'
+rows: 5
+items:
+  border:
+    material: '%mutethemes_color_31%'
+    name: ' '
+    slots: 0-8, 9, 17-18, 26-27, 35-44
+  geyser:
+    material: magma_block
+    name: '{vote_color}Гейзер'
+    slot: 31
+    lore:
+      - '%mutethemes_color_28%Голосов: %mutethemes_color_2%{votes}'
+      - ''
+      - '{vote_status}'
+    action: vote geyser
+  volcano:
+    material: BLAZE_POWDER
+    name: '{vote_color}Вулкан'
+    slot: 23
+    lore:
+      - '%mutethemes_color_28%Голосов: %mutethemes_color_2%{votes}'
+      - ''
+      - '{vote_status}'
+    action: vote volcano
+  beacon:
+    material: BEACON
+    name: '{vote_color}Маяк убийца'
+    slot: 20
+    lore:
+      - '%mutethemes_color_28%Голосов: %mutethemes_color_2%{votes}'
+      - ''
+      - '{vote_status}'
+    action: vote beacon
+  meteor:
+    material: FIRE_CHARGE
+    name: '{vote_color}Метеоритный дождь'
+    slot: 21
+    lore:
+      - '%mutethemes_color_28%Голосов: %mutethemes_color_2%{votes}'
+      - ''
+      - '{vote_status}'
+    action: vote meteor
+  death_chest:
+    material: ENDER_CHEST
+    name: '{vote_color}Сундук смерти'
+    slot: 24
+    lore:
+      - '%mutethemes_color_28%Голосов: %mutethemes_color_2%{votes}'
+      - ''
+      - '{vote_status}'
+    action: vote death_chest
+  massacre:
+    material: SOUL_LANTERN
+    name: '{vote_color}Адская резня'
+    slot: 13
+    lore:
+      - '%mutethemes_color_28%Голосов: %mutethemes_color_2%{votes}'
+      - ''
+      - '{vote_status}'
+    action: vote massacre

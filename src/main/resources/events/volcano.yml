@@ -1,0 +1,297 @@
+enabled: true
+name: Вулкан
+chest-title: Вулкан
+radius: 50
+gps: true
+teleport: true
+close-chests: true
+show-in-list: true
+timers:
+  announce: 180
+  countdown: 300
+  active: 120
+  cleanup: 0
+countdown-sound:
+  seconds: 5
+  sound: ''
+spawn-sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+bossbar:
+  enabled: true
+  color: RED
+  overlay: SEGMENTED_20
+  titles:
+    countdown: '%mutethemes_color_21%Вулкан %mutethemes_color_15%- До извержения: %mutethemes_color_21%{seconds} сек'
+    active: '%mutethemes_color_21%Вулкан %mutethemes_color_15%- Потухнет через: %mutethemes_color_21%{seconds} сек'
+    cleanup: '%mutethemes_color_21%Вулкан %mutethemes_color_15%- Потухнет через: %mutethemes_color_21%{seconds} сек'
+hologram:
+  enabled: true
+  offset: 0.5 1.5 0.5
+  spacing: 0.25
+  lines:
+    countdown:
+      - '%mutethemes_color_1%[Вулкан]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Идёт активация. %mutethemes_color_1%<obf>|||</obf>'
+      - '%mutethemes_color_1%До извержения: %mutethemes_color_1%{seconds} сек'
+    active:
+      - '%mutethemes_color_1%[Вулкан]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Начал извергаться! %mutethemes_color_1%<obf>|||</obf>'
+    cleanup:
+      - '%mutethemes_color_1%[Вулкан]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Скоро исчезнет %mutethemes_color_1%<obf>|||</obf>'
+broadcast:
+  announce:
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╔═══╦═╦══╦═╦══╦══╦══╦══╗</gradient>
+    - '%mutethemes_color_3% ║'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%     <obf>%mutethemes_color_1%|||</obf>%mutethemes_color_1%   [Вулкан]   <obf>%mutethemes_color_1%|||</obf>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Появится уже через%mutethemes_color_15% 3 минуты!'
+    - '%mutethemes_color_3% ║'
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╚═══╩═╩══╩═╩══╩══╩══╩══╝</gradient>
+  spawn:
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╔═══╦═╦══╦═╦══╦══╦══╦══╗</gradient>
+    - '%mutethemes_color_3% ║'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%     <obf>%mutethemes_color_1%|||</obf>%mutethemes_color_1%   [Вулкан]   <obf>%mutethemes_color_1%|||</obf>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Уровень лута: {rarity}'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Появился на координатах%mutethemes_color_15% <hover:show_text:''%mutethemes_color_15%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_15%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>%mutethemes_color_15%{coords}</click></hover>'
+    - '%mutethemes_color_3% ║'
+    - <gradient:%mutethemes_color_1%:%mutethemes_color_3%> ╚═══╩═╩══╩═╩══╩══╩══╩══╝</gradient>
+status:
+  countdown:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент появился, до начала %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  active:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Извержение!'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  cleanup:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент закончился, удаление через %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+  announce:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Еще не появился, появится через %mutethemes_color_15%{time}'
+  removing:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: Удаление'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+placement:
+  mode: random
+  world: world
+  radius: 2500
+  min-y: 30
+  max-y: 120
+  fixed:
+    world: world
+    x: 0
+    y: 80
+    z: 0
+  schematic: volcano.schem
+  offset: 0 0 0
+  paste-air: true
+  clear-above: 20
+  chest-blocks:
+    - ENDER_CHEST
+  blocked-surfaces:
+    - WATER
+    - LAVA
+    - SNOW
+    - OAK_LEAVES
+    - SPRUCE_LEAVES
+    - BIRCH_LEAVES
+    - JUNGLE_LEAVES
+    - ACACIA_LEAVES
+    - DARK_OAK_LEAVES
+    - AZURE_BLUET
+    - ALLIUM
+    - BLUE_ORCHID
+    - POPPY
+    - DANDELION
+    - SEAGRASS
+    - DEAD_BUSH
+    - FERN
+    - SHORT_GRASS
+    - RED_MUSHROOM
+    - BROWN_MUSHROOM
+    - LILY_OF_THE_VALLEY
+    - CORNFLOWER
+    - OXEYE_DAISY
+    - PINK_TULIP
+    - WHITE_TULIP
+    - ORANGE_TULIP
+    - RED_TULIP
+    - LARGE_FERN
+    - TALL_GRASS
+    - PEONY
+    - ROSE_BUSH
+    - SUNFLOWER
+    - LILAC
+    - CACTUS
+    - SUGAR_CANE
+    - KELP
+    - LILY_PAD
+  blocked-biomes:
+    - OCEAN
+    - RIVER
+    - WINDSWEPT_HILLS
+    - LUKEWARM_OCEAN
+    - FOREST
+    - SWAMP
+    - BEACH
+  terrain:
+    floor-check:
+      enabled: false
+      radius: 4
+      step: 3
+    air-check:
+      enabled: false
+      radius: 5
+      height: 4
+      step: 2
+region-flags:
+  pvp: allow
+  build: deny
+  block-break: deny
+  block-place: deny
+  tnt: deny
+  lighter: deny
+  creeper-explosion: deny
+  ghast-fireball: deny
+  other-explosion: deny
+  enderman-grief: deny
+  fire-spread: deny
+  snowman-trails: deny
+  ravager-grief: deny
+  lava-fire: deny
+  water-flow: deny
+  lava-flow: deny
+  ice-melt: deny
+  chest-access: deny
+volcano:
+  crater-block: BEDROCK
+  launch-block: BARRIER
+  eruption:
+    interval: 7
+    delay: 1
+    min-items: 1
+    max-items: 3
+    wave-length: 80
+    gap-min: 3
+    gap-max: 17
+  launch:
+    power: 1.0
+    spread: 1.0
+    lift-min: 0.6
+    lift-max: 2.0
+  item-trail:
+    type: FLAME
+    count: 1
+    spread: 0.1 0.1 0.1
+    speed: 0
+    enabled: true
+    period-ticks: 1
+    max-seconds: 3
+    stop-on-ground: true
+    burning: true
+    back-offset: 0
+  ambient:
+    interval-ticks: 2
+    smoke:
+      type: SMOKE_LARGE
+      count: 3
+      spread: 0.2 0.2 0.2
+      speed: 0
+      columns: 21
+      y-step: 0.2
+      life-min: 20
+      life-max: 100
+      drift:
+        x-min: -0.3
+        x-max: 0.1
+        z-min: -0.2
+        z-max: 0.2
+      vents:
+        materials:
+          - LAVA
+          - MAGMA_BLOCK
+        radius: 16
+        down: 16
+        up: 4
+        y-offset: 0
+        only-surface: true
+        fallback-radius: 1
+    ash:
+      type: WHITE_ASH
+      count: 200
+      spread: 10 10 10
+      speed: 0.5
+      offset: -0.5 -4.5 -0.5
+      scatter: 3.0 0 3.0
+  sounds:
+    warning: ENTITY_ENDER_DRAGON_AMBIENT 20 0.5
+    eruption: BLOCK_FIRE_EXTINGUISH 4 1
+    ambient: AMBIENT_BASALT_DELTAS_LOOP 0.6 1.0
+    ambient-interval: 30
+    mood:
+      sound: AMBIENT_CRIMSON_FOREST_MOOD 4 1
+      period-min: 13.2
+      period-max: 23.2
+  finale:
+    enabled: true
+    sound: ENTITY_GENERIC_EXPLODE 1 0.5
+    particles:
+      center:
+        blast:
+          type: EXPLOSION_HUGE
+          count: 5
+          spread: 1.5 1.5 1.5
+          speed: 0
+        sparks:
+          type: END_ROD
+          count: 100
+          spread: 0 0 0
+          speed: 0.3
+        cloud:
+          type: CLOUD
+          count: 100
+          spread: 0 0 0
+          speed: 0.3
+      ground:
+        lava:
+          type: LAVA
+          count: 40
+          spread: 4 4 4
+          speed: 0
+        smoke:
+          type: SMOKE_LARGE
+          count: 50
+          spread: 4 4 4
+          speed: 0
+    debris:
+      type: ITEM_CRACK
+      count: 500
+      spread: 1.5 1.5 1.5
+      speed: 0.8
+      blocks:
+        - ANCIENT_DEBRIS
+        - OBSIDIAN
+    stop-event: true
+    stop-delay: 0.2
+    after-waves: 15
+    after-wave-delay: 4.25
+    before-end: 16.3
+    height: 31
+    fuse: 5
+    spawn-spread: 0.02
+    spawn-up: 0.2
+    timer-color: '%mutethemes_color_15%'
+    blast-height: 1
+    sparks:
+      count: 4
+      type: FLAME
+      spread: 0 0 0
+      speed: 0
+      power: 0.27
+      drag: 0.88
+      gravity: 0.04
+      fall-speed: 0.08
+      lifetime: 4.5

@@ -1,0 +1,202 @@
+enabled: false
+name: Проклятое кладбище
+chest-title: <#9B5DE5>Мистический сундук
+radius: 40
+gps: true
+teleport: true
+close-chests: true
+show-in-list: true
+timers:
+  announce: 300
+  countdown: 120
+  active: 120
+  cleanup: 0
+countdown-sound:
+  seconds: 5
+  sound: ''
+spawn-sound: ENTITY_WITHER_SPAWN 0.5 0.6
+bossbar:
+  enabled: true
+  color: PURPLE
+  overlay: SOLID
+  titles:
+    countdown: '%mutethemes_color_1%[+]%mutethemes_color_1% Проклятое кладбище %mutethemes_color_1%| Пробуждение: %mutethemes_color_1%{seconds} сек'
+    active: '%mutethemes_color_1%[+]%mutethemes_color_1% Проклятое кладбище %mutethemes_color_1%| Склеп открыт: %mutethemes_color_1%{seconds} сек'
+    cleanup: '%mutethemes_color_1%[+]%mutethemes_color_1% Проклятое кладбище %mutethemes_color_1%| Исчезновение: %mutethemes_color_1%{seconds} сек'
+hologram:
+  enabled: false
+  offset: 0.5 1.5 0.5
+  spacing: 0.25
+  lines:
+    countdown:
+      - '%mutethemes_color_28%Сундук закрыт'
+    active:
+      - '%mutethemes_color_28%Сундук открыт'
+    cleanup:
+      - '%mutethemes_color_28%Сундук закрыт'
+broadcast:
+  announce:
+    - '%mutethemes_color_2% ╔══╦══╦══╦═%mutethemes_color_1%═╦%mutethemes_color_2%══╦══╦══╦══╗'
+    - '%mutethemes_color_1% ║'
+    - '%mutethemes_color_1% ║%mutethemes_color_1%     <obf>%mutethemes_color_1%|||</obf>%mutethemes_color_1%   [Проклятое кладбище]   %mutethemes_color_1%<obf>|||</obf>'
+    - '%mutethemes_color_1% ║%mutethemes_color_1%   Появится уже через%mutethemes_color_1% 5 минуты!'
+    - '%mutethemes_color_1% ║'
+    - '%mutethemes_color_2% ╚══╩══╩══╩═%mutethemes_color_1%═╩%mutethemes_color_2%══╩══╩══╩══╝'
+  spawn:
+    - '%mutethemes_color_2% ╔══╦══╦══╦═%mutethemes_color_1%═╦%mutethemes_color_2%══╦══╦══╦══╗'
+    - '%mutethemes_color_1% ║'
+    - '%mutethemes_color_1% ║%mutethemes_color_1%     <obf>%mutethemes_color_1%|||</obf>%mutethemes_color_1%   [Проклятое кладбище]   %mutethemes_color_1%<obf>|||</obf>'
+    - '%mutethemes_color_1% ║%mutethemes_color_1%   Соберите проклятые цветы'
+    - '%mutethemes_color_1% ║%mutethemes_color_1%   и заберите все сокровища склепа.'
+    - '%mutethemes_color_1% ║%mutethemes_color_1%   Кладбище ждёт вас: <hover:show_text:''%mutethemes_color_1%➥ Нажмите%mutethemes_color_25%, чтобы установить %mutethemes_color_1%GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>%mutethemes_color_1%[{coords}]</click></hover>'
+    - '%mutethemes_color_1% ║'
+    - '%mutethemes_color_2% ╚══╩══╩══╩═%mutethemes_color_1%═╩%mutethemes_color_2%══╩══╩══╩══╝'
+status:
+  countdown:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Кладбище пробуждается: %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>[{coords}]</click></hover>'
+  active:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус:%mutethemes_color_15% » Склеп открыт, до окончания %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>[{coords}]</click></hover>'
+  cleanup:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент закончился, удаление через %mutethemes_color_15%{time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>[{coords}]</click></hover>'
+  announce:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Еще не появился, появится через %mutethemes_color_15%{time}'
+  removing:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: Удаление'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>[{coords}]</click></hover>'
+placement:
+  mode: random
+  world: world
+  radius: 2500
+  min-y: 30
+  max-y: 120
+  fixed:
+    world: world
+    x: 0
+    y: 80
+    z: 0
+  schematic: graveyard.schem
+  offset: -18 -4 -20
+  paste-air: true
+  clear-above: 25
+  chest-blocks:
+    - ENDER_CHEST
+  blocked-surfaces:
+    - WATER
+    - LAVA
+    - SNOW
+    - SAND
+    - OAK_LEAVES
+    - SPRUCE_LEAVES
+    - BIRCH_LEAVES
+    - JUNGLE_LEAVES
+    - ACACIA_LEAVES
+    - DARK_OAK_LEAVES
+    - CACTUS
+    - SUGAR_CANE
+    - KELP
+    - LILY_PAD
+  allowed-biomes:
+    - PLAINS
+    - SUNFLOWER_PLAINS
+    - SAVANNA
+  terrain:
+    floor-check:
+      enabled: false
+      radius: 4
+      step: 3
+    air-check:
+      enabled: false
+      radius: 5
+      height: 4
+      step: 2
+    flat-radius: 18
+    max-height-diff: 3
+    candidates: 10
+    fill-below: 8
+    clear-interior: true
+region-flags:
+  pvp: allow
+  build: deny
+  block-break: deny
+  block-place: deny
+  tnt: deny
+  lighter: deny
+  creeper-explosion: deny
+  ghast-fireball: deny
+  other-explosion: deny
+  enderman-grief: deny
+  fire-spread: deny
+  snowman-trails: deny
+  ravager-grief: deny
+  lava-fire: deny
+  water-flow: deny
+  lava-flow: deny
+  ice-melt: deny
+  chest-access: deny
+graveyard:
+  undead:
+    interval-ticks: 40
+    max-alive: 24
+    health: 60
+    spawn-radius: 14
+    types:
+      - ZOMBIE
+      - SKELETON
+      - HUSK
+    grave-blocks:
+      - SOUL_SAND
+      - SOUL_SOIL
+    name: ''
+    elite:
+      chance: 15
+      health-multiplier: 2
+      name: ''
+    drops:
+      - item: loot
+        chance: 20
+      - item: BONE
+        chance: 50
+        min: 1
+        max: 2
+      - item: COAL
+        chance: 15
+        min: 1
+        max: 1
+  doors:
+    step-ticks: 3
+  flowers:
+    drops:
+      - item: loot
+        chance: 25
+    grow-per-step: 4
+    grow-step-ticks: 4
+    curse:
+      chance: 30
+      title: <#000000><bold>☠
+      subtitle: <#000000><bold>[ <#FF6600>Проклятье! <#000000><bold>]
+      effects:
+        NAUSEA:
+          seconds: 7
+          level: 2
+        BLINDNESS:
+          seconds: 5
+          level: 2
+        WITHER:
+          seconds: 5
+          level: 2
+  pulse:
+    period-ticks: 420
+    regrow-chance: 45
+  sounds:
+    grave: BLOCK_SOUL_SAND_BREAK 1 0.7
+    spawn: ENTITY_WITHER_SKELETON_AMBIENT 1 1
+    door: BLOCK_IRON_TRAPDOOR_OPEN 1 0.6
+    curse: ENTITY_WITHER_AMBIENT 0.4 1.4

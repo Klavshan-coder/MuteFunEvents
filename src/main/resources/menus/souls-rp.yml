@@ -1,0 +1,49 @@
+title: <font:minecraft:soul_collector><white>0A1B2z2C</font>
+rows: 4
+items:
+  rare:
+    material: PAPER
+    name: '%mutethemes_color_1%[Обменять x5]'
+    slots: 0,1,2,9,10,11,18,19,20,27,28,29
+    lore:
+      - '%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы Обменять'
+      - '%mutethemes_color_25%Проклятую душу на'
+      - '%mutethemes_color_25%предмет%mutethemes_color_25% Солидного %mutethemes_color_25%уровня'
+    model-data:
+      floats:
+        - 1.0
+      flags: []
+      colors: []
+      strings: []
+    action: exchange rare 5
+  epic:
+    material: PAPER
+    name: '%mutethemes_color_1%[Обменять x7]'
+    slots: 3,4,5,12,13,14,21,22,23,30,31,32
+    lore:
+      - '%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы Обменять'
+      - '%mutethemes_color_25%Проклятую душу на'
+      - '%mutethemes_color_25%предмет%mutethemes_color_25% Элитного %mutethemes_color_25%уровня'
+    model-data:
+      floats:
+        - 1.0
+      flags: []
+      colors: []
+      strings: []
+    action: exchange epic 7
+  legendary:
+    material: PAPER
+    name: '%mutethemes_color_1%[Обменять x10]'
+    slots: 6,7,8,15,16,17,24,25,26,33,34,35
+    lore:
+      - '%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы Обменять'
+      - '%mutethemes_color_25%Проклятую душу на предмет'
+      - <gradient:%mutethemes_color_1%:%mutethemes_color_2%>Легендарного</gradient>%mutethemes_color_25% уровня
+    model-data:
+      floats:
+        - 1.0
+      flags: []
+      colors: []
+      strings: []
+    action: exchange legendary 10
+open-sound: UI_BUTTON_CLICK 1.0 1.0

@@ -1,0 +1,25 @@
+name: MuteFunEvents
+version: '${project.version}'
+main: mutestudio.mutestudio.MuteFunEvents
+api-version: '1.21.11'
+author: klavshan
+website: https://t.me/mutestudio
+description: Серверные ивенты MuteStudio
+softdepend:
+  - WorldEdit
+  - FastAsyncWorldEdit
+  - WorldGuard
+  - Vault
+  - PlaceholderAPI
+  - MuteThemes
+commands:
+  event:
+    description: Ивенты MuteStudio
+    aliases: [events, mfe]
+permissions:
+  mutefunevents.use:
+    default: true
+  mutefunevents.admin:
+    default: op
+    children:
+      mutefunevents.use: true

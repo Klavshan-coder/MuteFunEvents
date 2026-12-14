@@ -1,0 +1,148 @@
+enabled: true
+name: Сундук смерти
+chest-title: <dark_purple>Мистический сундук
+radius: 50
+gps: true
+teleport: false
+close-chests: true
+show-in-list: true
+timers:
+  announce: 180
+  countdown: 300
+  active: 60
+  cleanup: 0
+countdown-sound:
+  seconds: 5
+  sound: BLOCK_NOTE_BLOCK_PLING 1 0.9
+spawn-sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+bossbar:
+  enabled: true
+  color: RED
+  overlay: SEGMENTED_20
+  titles:
+    countdown: '%mutethemes_color_15%Сундук смерти откроется через %mutethemes_color_21%{seconds} сек'
+    active: '%mutethemes_color_15%Сундук смерти открыт. До удаления: %mutethemes_color_21%{seconds} сек'
+    cleanup: '%mutethemes_color_21%Сундук смерти %mutethemes_color_15%- До удаления: %mutethemes_color_21%{seconds} сек'
+hologram:
+  enabled: true
+  offset: 0.5 2.0 0.5
+  spacing: 0.25
+  lines:
+    countdown:
+      - '%mutethemes_color_1%[Сундук Смерти]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Идёт активация. %mutethemes_color_1%<obf>|||</obf>'
+      - '%mutethemes_color_1%До открытия: %mutethemes_color_1%{seconds} сек'
+    active:
+      - '%mutethemes_color_1%[Сундук Смерти]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Открыт! %mutethemes_color_1%<obf>|||</obf>'
+    cleanup:
+      - '%mutethemes_color_1%[Сундук Смерти]'
+      - '%mutethemes_color_1%<obf>|||</obf> %mutethemes_color_1%Удаление. %mutethemes_color_1%<obf>|||</obf>'
+  bottom: 2.0
+broadcast:
+  announce:
+    - '%mutethemes_color_3% ╔%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╦%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╗'
+    - '%mutethemes_color_3% ║'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%     %mutethemes_color_1%<obf>|||</obf>%mutethemes_color_1%  [Сундук Смерти]   %mutethemes_color_1%<obf>|||</obf>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Появится уже через %mutethemes_color_15%3 минуты!'
+    - '%mutethemes_color_3% ║'
+    - '%mutethemes_color_3% ╚%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╩%mutethemes_color_3%═%mutethemes_color_3%═%mutethemes_color_3%╝'
+  spawn:
+    - <gradient:%mutethemes_color_3%:%mutethemes_color_1%>╔══╦══╦══╦══╦</gradient>%mutethemes_color_3%═<gradient:%mutethemes_color_1%:%mutethemes_color_3%>═╦══╦══╦══╗</gradient>
+    - '%mutethemes_color_3%║'
+    - '%mutethemes_color_3%║%mutethemes_color_25%     <obf>%mutethemes_color_3%|||</obf>%mutethemes_color_1%   [Сундук Смерти]   <obf>%mutethemes_color_3%|||</obf>'
+    - '%mutethemes_color_3%║%mutethemes_color_25%     Уровень лута:%mutethemes_color_15% {rarity}'
+    - '%mutethemes_color_3%║%mutethemes_color_25%     Появился на <hover:show_text:''%mutethemes_color_1%➥ Нажмите%mutethemes_color_25%, чтобы открыть %mutethemes_color_1%Меню''><click:run_command:''/darena''>%mutethemes_color_2%Арене Смерти %mutethemes_color_1%(/darena)</click></hover>'
+    - '%mutethemes_color_3%║'
+    - '%mutethemes_color_25%<gradient:%mutethemes_color_3%:%mutethemes_color_1%>╚══╩══╩══╩══╩</gradient>%mutethemes_color_3%═<gradient:%mutethemes_color_1%:%mutethemes_color_3%>═╩══╩══╩══╝</gradient>'
+status:
+  countdown:
+    - '%mutethemes_color_1%[Ивенты]'
+    - '%mutethemes_color_1%[{index}]%mutethemes_color_2% {name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Уровень лута:%mutethemes_color_15% {rarity}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус:%mutethemes_color_15% » Открытие через: {seconds} сек'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Место:%mutethemes_color_15% <hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы открыть %mutethemes_color_2%Меню''><click:run_command:''/darena''>/darena</click></hover>'
+  active:
+    - '%mutethemes_color_1%[Ивенты]'
+    - '%mutethemes_color_1%[{index}]%mutethemes_color_2% {name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Уровень лута:%mutethemes_color_15% {rarity}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус:%mutethemes_color_15% » Сундук открыт (осталось {time})'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Место:%mutethemes_color_15% <hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы открыть %mutethemes_color_2%Меню''><click:run_command:''/darena''>/darena</click></hover>'
+  cleanup:
+    - '%mutethemes_color_1%[Ивенты]'
+    - '%mutethemes_color_1%[{index}]%mutethemes_color_2% {name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус:%mutethemes_color_15% » Удаление через {time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Место:%mutethemes_color_15% <hover:show_text:''%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы открыть %mutethemes_color_2%Меню''><click:run_command:''/darena''>/darena</click></hover>'
+  announce:
+    - '%mutethemes_color_1%[Ивенты]'
+    - '%mutethemes_color_1%[{index}]%mutethemes_color_2% {name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус:%mutethemes_color_15% » Появится через {time}'
+  removing:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: Удаление'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_2%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps {x} {y} {z}''>{coords}</click></hover>'
+placement:
+  mode: fixed
+  world: spawn
+region-flags:
+  build: deny
+  block-break: deny
+  block-place: deny
+  tnt: deny
+  creeper-explosion: deny
+  other-explosion: deny
+  ghast-fireball: deny
+  lighter: deny
+  fire-spread: deny
+  lava-fire: deny
+  water-flow: deny
+  lava-flow: deny
+death-chest:
+  points:
+    - spawn;-260;61;29;minecraft:ender_chest[facing=south,waterlogged=false]
+    - spawn;-233;67;-4;minecraft:ender_chest[facing=south,waterlogged=false]
+    - spawn;-222;67;29;minecraft:ender_chest[facing=north,waterlogged=false]
+    - spawn;-201;68;48;minecraft:ender_chest[facing=north,waterlogged=false]
+  restore-block: true
+  arena:
+    world: spawn
+    from: -269 56 -25
+    to: -181 77 71
+    region: arena
+  aura:
+    enabled: true
+    radius: 10
+    effect: GLOWING
+    level: 1
+    seconds: 10
+  ring:
+    offset: 0.5 0.0 0.5
+    radius: 1.0
+    rotation: 4
+    spinner:
+      type: FLAME
+      count: 0
+      spread: 0 0 0
+      speed: 0
+      points: 4
+      spin: 4.5
+    outline:
+      type: SMOKE_NORMAL
+      count: 0
+      spread: 0 0 0
+      speed: 0
+      points: 26
+  ambient:
+    period: 1
+    smoke:
+      type: SMOKE_LARGE
+      count: 12
+      spread: 4 2 4
+      speed: 0
+      offset: 0.5 1.0 0.5
+    souls:
+      type: SOUL
+      count: 10
+      spread: 4 0 4
+      speed: 0.05
+      offset: 0.5 -0.7 0.5

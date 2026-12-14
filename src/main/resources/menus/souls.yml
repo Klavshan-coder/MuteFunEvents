@@ -1,0 +1,71 @@
+title: <b>%mutethemes_color_1%★%mutethemes_color_2% Собиратель душ
+rows: 5
+items:
+  border:
+    material: '%mutethemes_color_31%'
+    name: ' '
+  rare:
+    material: SOUL_LANTERN
+    name: '%mutethemes_color_1%[Обменять x5]'
+    amount: 5
+    lore:
+      - '%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы Обменять'
+      - '%mutethemes_color_25%Проклятую душу на'
+      - '%mutethemes_color_25%предмет%mutethemes_color_25% Солидного %mutethemes_color_25%уровня'
+    action: exchange rare 5
+  epic:
+    material: SOUL_LANTERN
+    name: '%mutethemes_color_1%[Обменять x7]'
+    amount: 7
+    lore:
+      - '%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы Обменять'
+      - '%mutethemes_color_25%Проклятую душу на'
+      - '%mutethemes_color_25%предмет%mutethemes_color_25% Элитного %mutethemes_color_25%уровня'
+    action: exchange epic 7
+  legendary:
+    material: SOUL_LANTERN
+    name: '%mutethemes_color_1%[Обменять x10]'
+    amount: 10
+    lore:
+      - '%mutethemes_color_2%➥ Нажмите%mutethemes_color_25%, чтобы Обменять'
+      - '%mutethemes_color_25%Проклятую душу на предмет'
+      - <gradient:%mutethemes_color_1%:%mutethemes_color_2%>Легендарного</gradient>%mutethemes_color_25% уровня
+    action: exchange legendary 10
+animation:
+  - tick: 0
+    show: border 0,1,7,8,9,17,18,26,27,35,36,37,43,44
+  - tick: 1
+    show: border 38,39,40,41,42
+  - tick: 1
+    show: border 28,34
+  - tick: 3
+    show: border 10,16
+  - tick: 5
+    show: border 2,3,4,5,6
+    sound: BLOCK_GLASS_PLACE 1.0 1.0
+  - tick: 6
+    show: border 29,30,31,32,33
+    sound: BLOCK_GLASS_PLACE 1.0 1.0
+  - tick: 6
+    show: border 19,20,21,22,23,24,25
+    sound: BLOCK_GLASS_PLACE 1.0 1.0
+  - tick: 8
+    show: border 11,12,13,14,15
+    sound: BLOCK_GLASS_PLACE 1.0 1.0
+  - tick: 11
+    hide: 29,30,31,32,33
+    sound: BLOCK_GLASS_PLACE 1.0 1.0
+  - tick: 13
+    hide: 19,21,23,25
+    show:
+      - rare 20
+      - epic 22
+      - legendary 24
+    sound: BLOCK_GLASS_PLACE 1.0 1.0
+  - tick: 13
+    hide: 11,12,13,14,15
+    sound: BLOCK_GLASS_PLACE 1.0 1.0
+  - tick: 7
+    sound: BLOCK_GLASS_PLACE 1.0 1.0
+  - tick: 9
+    sound: BLOCK_GLASS_PLACE 1.0 1.0

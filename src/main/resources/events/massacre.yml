@@ -1,0 +1,172 @@
+enabled: true
+name: Адская резня
+chest-title: Адская резня
+radius: 50
+gps: true
+teleport: false
+close-chests: true
+show-in-list: true
+timers:
+  announce: 180
+  countdown: 0
+  active: 600
+  cleanup: 0
+countdown-sound:
+  seconds: 5
+  sound: ''
+spawn-sound: ENTITY_LIGHTNING_BOLT_THUNDER 1.0 1.0
+bossbar:
+  enabled: true
+  color: RED
+  overlay: SEGMENTED_20
+  titles:
+    active: '%mutethemes_color_21%Адская резня %mutethemes_color_15%- Осталось мобов: %mutethemes_color_21%{mobs}'
+hologram:
+  enabled: false
+broadcast:
+  announce:
+    - <gradient:%mutethemes_color_3%:%mutethemes_color_1%> ╔═══╦═╦══╦═╦</gradient>%mutethemes_color_3%═<gradient:%mutethemes_color_1%:%mutethemes_color_3%>═╦══╦══╦══╗</gradient>
+    - '%mutethemes_color_3% ║'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%     <obf>%mutethemes_color_3%|||</obf>%mutethemes_color_1%   [Адская резня]   %mutethemes_color_3%<obf>|||</obf>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Портал скоро откроется!'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Телепортация:%mutethemes_color_1% %mutethemes_color_1%<hover:show_text:''%mutethemes_color_1%➥ Нажмите%mutethemes_color_25%, чтобы отправиться к %mutethemes_color_1%Порталу''><click:run_command:''/warp portal''>/warp portal</click></hover>'
+    - '%mutethemes_color_3% ║'
+    - <gradient:%mutethemes_color_3%:%mutethemes_color_1%> ╚═══╩═╩══╩═╩</gradient>%mutethemes_color_3%═<gradient:%mutethemes_color_1%:%mutethemes_color_3%>═╩══╩══╩══╝</gradient>
+  spawn:
+    - <gradient:%mutethemes_color_3%:%mutethemes_color_1%> ╔═══╦═╦══╦═╦</gradient>%mutethemes_color_3%═<gradient:%mutethemes_color_1%:%mutethemes_color_3%>═╦══╦══╦══╗</gradient>
+    - '%mutethemes_color_3% ║'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%     <obf>%mutethemes_color_3%|||</obf>%mutethemes_color_1%   [Адская резня]   %mutethemes_color_3%<obf>|||</obf>'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Портал на резню активирован!'
+    - '%mutethemes_color_3% ║%mutethemes_color_25%   Телепортация:%mutethemes_color_1% %mutethemes_color_1%<hover:show_text:''%mutethemes_color_1%➥ Нажмите%mutethemes_color_25%, чтобы отправиться к %mutethemes_color_1%Порталу''><click:run_command:''/warp portal''>/warp portal</click></hover>'
+    - '%mutethemes_color_3% ║'
+    - <gradient:%mutethemes_color_3%:%mutethemes_color_1%> ╚═══╩═╩══╩═╩</gradient>%mutethemes_color_3%═<gradient:%mutethemes_color_1%:%mutethemes_color_3%>═╩══╩══╩══╝</gradient>
+status:
+  announce:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}: '
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» До открытия портала {time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Координаты: %mutethemes_color_2%<hover:show_text:''%mutethemes_color_15%Нажми%mutethemes_color_25%, чтобы установить GPS<newline>%mutethemes_color_25%Стрелка компаса будет<newline>%mutethemes_color_25%указывать на место ивента.''><click:run_command:''/event gps''>[{coords}]</click></hover>'
+  active:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Идёт страшный бой...'
+    - '%mutethemes_color_1%|| %mutethemes_color_2%/warp portal'
+  countdown:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент появился, до начала {time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_15%/warp portal'
+  cleanup:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Ивент закончился, удаление через {time}'
+    - '%mutethemes_color_1%|| %mutethemes_color_15%/warp portal'
+  removing:
+    - '%mutethemes_color_1%[{index}] %mutethemes_color_2%{name}:'
+    - '%mutethemes_color_1%|| %mutethemes_color_25%Статус: %mutethemes_color_15%» Удаление'
+    - '%mutethemes_color_1%|| %mutethemes_color_15%/warp portal'
+placement:
+  mode: fixed
+  world: event
+massacre:
+  arena:
+    world: event
+    position: 0 65 0
+  exit:
+    world: spawn
+    position: 0 90 0
+  soul:
+    material: SOUL_LANTERN
+    glow: true
+    name: <#d40202>[★]<#ffffe6> <#d40202>П<#ce0211>р<gradient:#c80220:#8900c4>оклятая душа</gradient>
+    lore:
+      - <#5555ff>Обменяй души на ценные
+      - <#5555ff>ресурсы у Собирателя душ
+      - <blue>(/warp soulcollector)
+    drop-chance: 0
+    hard-drop-chance: 100
+  tiers:
+    easy:
+      name: '%mutethemes_color_14%Лёгкий'
+    hard:
+      name: '%mutethemes_color_26%Сложный'
+  waves:
+    interval: 15
+    min: 10
+    max: 20
+    max-alive: 60
+    goal-kills: 400
+  mob-name: '%mutethemes_color_26%{health}/{max_health}'
+  mobs:
+    - PIGLIN;CROSSBOW;30-60;EASY
+    - PIGLIN;DIAMOND_SWORD;30-80;EASY
+    - PIGLIN_BRUTE;NETHERITE_AXE;50-80;EASY
+    - WITHER_SKELETON;NETHERITE_SWORD;120-180;HARD
+  spawn-points:
+    easy:
+      - event;15.5;62.0;14.5
+      - event;21.5;63.0;19.5
+      - event;26.5;62.0;28.5
+      - event;30.5;62.0;36.5
+      - event;37.5;62.0;41.5
+      - event;43.5;62.0;34.5
+      - event;44.5;62.0;44.5
+      - event;43.5;62.0;53.5
+      - event;40.5;62.0;62.5
+      - event;48.5;62.0;89.5
+      - event;33.5;62.0;92.5
+      - event;23.5;63.0;78.5
+      - event;14.5;62.0;77.5
+      - event;-0.5;62.0;70.5
+      - event;-9.5;62.0;72.5
+      - event;-16.5;62.0;68.5
+      - event;-30.5;62.0;69.5
+      - event;-37.5;62.0;26.5
+      - event;-44.5;62.0;19.5
+      - event;-48.5;62.0;8.5
+      - event;-43.5;65.0;-3.5
+      - event;-31.5;64.0;-1.5
+      - event;-26.5;62.0;13.5
+      - event;-17.5;64.0;17.5
+      - event;-3.5;62.0;20.5
+      - event;1.5;63.0;27.5
+      - event;5.5;63.0;36.5
+      - event;2.5;63.0;43.5
+      - event;1.5;63.0;59.5
+      - event;0.5;64.0;93.5
+    hard:
+      - event;7.5;53.0;138.5
+      - event;18.5;53.0;136.5
+      - event;36.5;52.0;128.5
+      - event;48.5;54.0;123.5
+      - event;-10.5;54.0;112.5
+      - event;-28.5;52.0;113.5
+      - event;-40.5;53.0;113.5
+      - event;-50.5;52.0;136.5
+      - event;-51.5;54.0;149.5
+      - event;-50.5;52.0;164.5
+      - event;-41.5;53.0;168.5
+      - event;-33.5;52.0;165.5
+      - event;-18.5;52.0;166.5
+      - event;-0.5;51.0;178.5
+      - event;8.5;52.0;182.5
+      - event;23.5;54.0;174.5
+      - event;43.5;51.0;163.5
+      - event;53.5;54.0;174.5
+      - event;56.5;54.0;189.5
+      - event;51.5;54.0;199.5
+      - event;25.5;52.0;195.5
+      - event;-8.5;51.0;194.5
+      - event;-33.5;52.0;196.5
+      - event;-50.5;54.0;196.5
+      - event;-75.5;52.0;197.5
+  finish:
+    title: ''
+    subtitle: '%mutethemes_color_26%Ивент завершён.'
+  portal:
+    closed: '%mutethemes_color_15%Портал ещё не открыт!'
+    inactive:
+      - '%mutethemes_color_15%Данный портал телепортирует только на %mutethemes_color_15%ивенты'
+      - '%mutethemes_color_15%Для входа в ад, Вам необходимо строить свой портал'
+  blocked-commands:
+    - /spawn
+    - /home
+    - /warp
+    - /tpa
+    - /tpaccept
