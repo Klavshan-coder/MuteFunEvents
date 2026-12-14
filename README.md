@@ -23,16 +23,6 @@ Automatic server events with schematic builds, animations and loot chests for Pa
 `/event start | stop | forcevote | give | loot | souls | reload` (`mutefunevents.admin`)
 
 ## Dependencies
-
-Required: Paper 1.21.11+, Java 21
-Optional: WorldEdit/FAWE, WorldGuard, Vault, PlaceholderAPI, MuteThemes
-
-## Build
-
-```bash
-mvn package
-```
-
----
+WorldEdit/FAWE, WorldGuard, Vault, PlaceholderAPI, MuteThemes
 
 Made by **MuteStudio** · [mutestudio.xyz](https://mutestudio.xyz) · [t.me/mutestudio](https://t.me/mutestudio)
